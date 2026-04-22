@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+*.pyd
+web/node_modules/
+web/dist/
+dist/
+build/
+target/
+src-tauri/target/
+data/
+.env.local
+.DS_Store

@@ -1,0 +1,48 @@
+app:
+  host: 127.0.0.1
+  port: 8788
+  allowed_hosts:
+    - 127.0.0.1
+    - ::1
+    - localhost
+  database_path: data/app.db
+  output_dir: data/outputs
+  ffmpeg_path: ""
+  enable_live_models: false
+  default_generation_engine: volcengine_api
+
+license:
+  edition: lite
+  mode: community
+  issued_to: public-demo
+  license_key: ""
+  trial_started_at: null
+  expires_at: null
+  allowed_machines: []
+  feature_overrides:
+    real_providers: false
+    batch_jobs: false
+
+provider_routing:
+  avatar:
+    primary:
+      - jimeng_web
+    fallback: []
+  broll:
+    primary:
+      - volcengine_api
+    fallback:
+      - jimeng_web
+
+providers:
+  volcengine_api:
+    enabled: false
+  jimeng_web:
+    enabled: false
+  codex_exec:
+    enabled: false
+
+script_model_routing:
+  hard_problem_model: deepseek-reasoner
+  priority: []
+  endpoints: []
