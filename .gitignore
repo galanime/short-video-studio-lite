@@ -10,6 +10,10 @@ dist/
 build/
 target/
 src-tauri/target/
+src/short_video_studio.egg-info/
 data/
+.env
 .env.local
+logs/
+tools/
 .DS_Store
